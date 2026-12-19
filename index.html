@@ -1,0 +1,1186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fffdf8">
+<title>OKP KHAS OFFICIAL POINT</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<style>
+:root {
+  --gold: #a47d0b;
+  --gold-dark: #80610b;
+  --light: #fff6df;
+  --border: #e8d9a9;
+  --text: #292929;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffdf8;
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+}
+header {
+  text-align: center;
+  padding: 24px 12px;
+  background: white;
+  border-bottom: 2px solid #c9a227;
+}
+header h1 {
+  color: var(--gold);
+  margin: 0;
+  font-size: clamp(22px, 5vw, 30px);
+  line-height: 1.3;
+}
+header p { color: #666; margin: 7px 0 0; }
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 10px;
+  background: var(--light);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+nav a {
+  color: var(--gold-dark);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+nav a:hover { background: #f2e5bd; }
+section {
+  max-width: 950px;
+  margin: auto;
+  padding: 20px 14px;
+  scroll-margin-top: 65px;
+}
+h2 { color: var(--gold); font-size: 23px; margin: 0 0 12px; }
+h3 { font-size: 19px; margin: 0 0 12px; }
+p { margin: 8px 0; }
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 17px;
+  margin: 13px 0;
+  box-shadow: 0 3px 12px #0000000b;
+}
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0 13px;
+  border: 1px solid #d8c68b;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  background: white;
+}
+input:focus, textarea:focus, select:focus {
+  outline: 2px solid #d8bd69;
+}
+textarea { min-height: 105px; resize: vertical; }
+button, .btn {
+  display: inline-block;
+  background: #ad8611;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  margin: 4px 3px;
+}
+button:hover, .btn:hover { background: #826408; }
+.secondary { background: #555; }
+.hidden { display: none !important; }
+.small { font-size: 13px; color: #666; }
+.status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #fff0c2;
+  color: #785900;
+  font-size: 13px;
+  font-weight: bold;
+}
+.status.done { background: #dff5e4; color: #176b30; }
+.enquiry-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  margin: 12px 0;
+  background: #fffefa;
+}
+.enquiry-card p { overflow-wrap: anywhere; }
+.result { padding: 10px 2px; margin-top: 10px; color: #765b08; }
+.owner-brand {
+  text-align: center;
+  color: var(--gold);
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 0 0 5px;
+}
+.owner-subtitle {
+  text-align: center;
+  color: #666;
+  margin: 0 0 18px;
+  font-size: 14px;
+}
+footer {
+  text-align: center;
+  background: var(--light);
+  padding: 22px 12px;
+  margin-top: 30px;
+  color: #555;
+}
+.whatsapp {
+  position: fixed;
+  right: 15px;
+  bottom: 16px;
+  background: #159447;
+  color: white;
+  border-radius: 30px;
+  padding: 12px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 3px 10px #0003;
+  z-index: 10;
+}
+hr { border: 0; border-top: 1px solid #eee; margin: 16px 0; }
+@media (max-width: 600px) {
+  nav { gap: 2px; }
+  nav a { padding: 7px 8px; font-size: 13px; }
+  section { padding: 17px 12px; }
+  .card { padding: 15px; }
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>OKP KHAS OFFICIAL POINT</h1>
+  <p>Your Trusted Online Service Point</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#account">Account</a>
+  <a href="#register">Register</a>
+  <a href="#contact">Contact</a>
+  <a href="#owner">Owner</a>
+</nav>
+
+<section id="home">
+  <div class="card">
+    <h2>Welcome to OKP KHAS OFFICIAL POINT</h2>
+    <p>Welcome! Contact us for online services, enquiries and support.</p>
+    <a class="btn" href="#services">Our Services</a>
+    <a class="btn" href="#contact">Contact Us</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="card">
+    <h2>About Us</h2>
+    <p>OKP KHAS OFFICIAL POINT provides online service assistance and customer support.</p>
+    <p><b>Location:</b> Balrampur, Uttar Pradesh, India</p>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="card">
+    <h3>General Enquiry</h3>
+    <p>Send us your questions or service-related enquiries.</p>
+  </div>
+  <div class="card">
+    <h3>Brand / Creator Enquiry</h3>
+    <p>For brand collaboration and creator-related enquiries.</p>
+  </div>
+</section>
+
+<section id="account">
+  <h2>Customer Account</h2>
+  <div class="card">
+    <div id="loginArea">
+      <h3>Customer Login</h3>
+      <input id="loginEmail" type="email" placeholder="Email address" autocomplete="email">
+      <input id="loginPassword" type="password" placeholder="Password" autocomplete="current-password">
+      <button type="button" onclick="customerLogin()">Login</button>
+      <button type="button" class="secondary" onclick="resetPassword()">Forgot Password?</button>
+    </div>
+
+    <div id="customerDashboard" class="hidden">
+      <h3>My Dashboard</h3>
+      <p id="customerWelcome"></p>
+      <button type="button" onclick="loadCustomerEnquiries()">Refresh My Enquiries</button>
+      <button type="button" class="secondary" onclick="logout()">Logout</button>
+      <hr>
+      <h3>My Enquiries</h3>
+      <div id="customerEnquiries">Your enquiries will appear here.</div>
+    </div>
+  </div>
+</section>
+
+<section id="register">
+  <h2>Create Customer Account</h2>
+  <div class="card">
+    <input id="signupName" type="text" placeholder="Your name" autocomplete="name">
+    <input id="signupEmail" type="email" placeholder="Email address" autocomplete="email">
+    <input id="signupPassword" type="password" placeholder="Create password" autocomplete="new-password">
+    <button type="button" onclick="customerSignup()">Register</button>
+    <p class="small">If email confirmation is enabled, confirm your email before logging in.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact & Enquiry</h2>
+  <div class="card">
+    <h3>General Enquiry Form</h3>
+    <input id="generalName" placeholder="Your name">
+    <input id="generalEmail" type="email" placeholder="Your email">
+    <textarea id="generalMessage" placeholder="Write your enquiry"></textarea>
+    <button type="button" onclick="submitEnquiry('general')">Submit Enquiry</button>
+    <div id="generalResult" class="result" aria-live="polite"></div>
+  </div>
+
+  <div class="card">
+    <h3>Brand / Creator Enquiry Form</h3>
+    <input id="brandName" placeholder="Your name">
+    <input id="brandEmail" type="email" placeholder="Your email">
+    <textarea id="brandMessage" placeholder="Write your enquiry"></textarea>
+    <button type="button" onclick="submitEnquiry('brand')">Submit Enquiry</button>
+    <div id="brandResult" class="result" aria-live="polite"></div>
+  </div>
+
+  <div class="card">
+    <h3>Contact Details</h3>
+    <p><b>Website:</b> OKP KHAS OFFICIAL POINT</p>
+    <p><b>Email:</b> <a href="mailto:okpkhasoffice@gmail.com">okpkhasoffice@gmail.com</a></p>
+    <p><b>Location:</b> Balrampur, Uttar Pradesh, India</p>
+    <p><b>WhatsApp:</b>
+      <a href="https://wa.me/917517606445?text=Hello%20OKP%20KHAS%20OFFICIAL%20POINT" target="_blank" rel="noopener">Contact us on WhatsApp</a>
+    </p>
+  </div>
+</section>
+
+<section id="owner">
+  <div class="card">
+    <h2 class="owner-brand">OKP KHAS OFFICIAL POINT</h2>
+    <p class="owner-subtitle">Owner Admin Panel</p>
+
+    <div id="ownerLoginArea">
+      <h3>Owner Login</h3>
+      <input id="ownerEmail" type="email" placeholder="Registered owner email" autocomplete="username">
+      <input id="ownerPassword" type="password" placeholder="Owner password" autocomplete="current-password">
+      <button type="button" onclick="ownerLogin()">Owner Login</button>
+    </div>
+
+    <div id="ownerDashboard" class="hidden">
+      <h3>All Customer Enquiries</h3>
+      <p>View enquiries and update their status below.</p>
+      <input id="searchEnquiries" placeholder="Search enquiries..." oninput="displayOwnerEnquiries()">
+      <button type="button" onclick="loadOwnerEnquiries()">Refresh Enquiries</button>
+      <button type="button" class="secondary" onclick="logout()">Logout</button>
+      <div id="ownerEnquiries"></div>
+    </div>
+
+    <div id="ownerResult" class="result" aria-live="polite"></div>
+  </div>
+</section>
+
+<footer>
+  <p><b>OKP KHAS OFFICIAL POINT</b></p>
+  <p>Balrampur, Uttar Pradesh, India</p>
+  <p>© 2026 OKP KHAS OFFICIAL POINT. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917517606445?text=Hello%20OKP%20KHAS%20OFFICIAL%20POINT" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+"use strict";
+
+const SUPABASE_URL = "https://itmtymequbeveynhanwp.supabase.co";
+const SUPABASE_KEY = "sb_publishable_8KHSbO9fdkXG_qkhxD75bQ_BfoKhK84";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+let currentSession = null;
+let allEnquiries = [];
+let isOwner = false;
+
+function el(id) {
+  return document.getElementById(id);
+}
+
+function showResult(id, message) {
+  const element = el(id);
+  if (element) element.textContent = message;
+}
+
+function formatDate(value) {
+  if (!value) return "Date unavailable";
+  const date = new Date(value);
+  return isNaN(date.getTime()) ? "Date unavailable" : date.toLocaleString();
+}
+
+function renderAccount(session) {
+  currentSession = session;
+
+  if (session && session.user) {
+    el("loginArea").classList.add("hidden");
+    el("customerDashboard").classList.remove("hidden");
+    el("customerWelcome").textContent =
+      "Welcome, " + (session.user.email || "Customer");
+  } else {
+    el("loginArea").classList.remove("hidden");
+    el("customerDashboard").classList.add("hidden");
+    el("customerEnquiries").textContent =
+      "Please login to see your enquiries.";
+  }
+}
+
+function renderOwnerLoggedOut() {
+  isOwner = false;
+  el("ownerLoginArea").classList.remove("hidden");
+  el("ownerDashboard").classList.add("hidden");
+  el("ownerEnquiries").textContent = "";
+}
+
+async function customerSignup() {
+  const name = el("signupName").value.trim();
+  const email = el("signupEmail").value.trim();
+  const password = el("signupPassword").value;
+
+  if (!name || !email || !password) {
+    alert("Please fill all registration fields.");
+    return;
+  }
+
+  if (password.length < 6) {
+    alert("Password must be at least 6 characters.");
+    return;
+  }
+
+  const { error } = await supabaseClient.auth.signUp({
+    email,
+    password,
+    options: { data: { full_name: name } }
+  });
+
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  el("signupPassword").value = "";
+  alert("Registration submitted. Check your email for confirmation if required, then login.");
+}
+
+async function customerLogin() {
+  const email = el("loginEmail").value.trim();
+  const password = el("loginPassword").value;
+
+  if (!email || !password) {
+    alert("Enter email and password.");
+    return;
+  }
+
+  const { error } = await supabaseClient.auth.signInWithPassword({
+    email,
+    password
+  });
+
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  const { data } = await supabaseClient.auth.getSession();
+  currentSession = data.session;
+  renderAccount(currentSession);
+  await loadCustomerEnquiries();
+  await checkOwner();
+  alert("Login successful.");
+}
+
+async function resetPassword() {
+  const email = el("loginEmail").value.trim();
+
+  if (!email) {
+    alert("First enter your email address in the login email box.");
+    return;
+  }
+
+  const { error } = await supabaseClient.auth.resetPasswordForEmail(email);
+
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  alert("If the email is registered, a password reset link will be sent. Check your inbox.");
+}
+
+async function ownerLogin() {
+  const email = el("ownerEmail").value.trim();
+  const password = el("ownerPassword").value;
+
+  if (!email || !password) {
+    alert("Enter owner email and password.");
+    return;
+  }
+
+  const { error } = await supabaseClient.auth.signInWithPassword({
+    email,
+    password
+  });
+
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  const { data } = await supabaseClient.auth.getSession();
+  currentSession = data.session;
+  renderAccount(currentSession);
+
+  const allowed = await checkOwner();
+
+  if (!allowed) {
+    await supabaseClient.auth.signOut();
+    currentSession = null;
+    renderAccount(null);
+    renderOwnerLoggedOut();
+    alert("This account is not authorized as an owner.");
+    return;
+  }
+
+  await loadOwnerEnquiries();
+  alert("Owner login successful.");
+}
+
+async function checkOwner() {
+  if (!currentSession) {
+    renderOwnerLoggedOut();
+    return false;
+  }
+
+  const { data, error } = await supabaseClient.rpc("is_admin");
+
+  if (error || data !== true) {
+    renderOwnerLoggedOut();
+    return false;
+  }
+
+  isOwner = true;
+  el("ownerLoginArea").classList.add("hidden");
+  el("ownerDashboard").classList.remove("hidden");
+  showResult("ownerResult", "Owner access verified.");
+  return true;
+}
+
+async function logout() {
+  const { error } = await supabaseClient.auth.signOut();
+
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  currentSession = null;
+  allEnquiries = [];
+  renderAccount(null);
+  renderOwnerLoggedOut();
+  showResult("ownerResult", "");
+  alert("You have been logged out.");
+}
+
+async function submitEnquiry(type) {
+  const prefix = type === "brand" ? "brand" : "general";
+  const name = el(prefix + "Name").value.trim();
+  const email = el(prefix + "Email").value.trim();
+  const message = el(prefix + "Message").value.trim();
+
+  if (!name || !email || !message) {
+    alert("Please fill all enquiry fields.");
+    return;
+  }
+
+  const row = {
+    name,
+    email,
+    message: (type === "brand" ? "[Brand / Creator] " : "[General] ") + message
+  };
+
+  if (currentSession && currentSession.user) {
+    row.user_id = currentSession.user.id;
+  }
+
+  const { error } = await supabaseClient.from("enquiries").insert([row]);
+
+  if (error) {
+    alert("Enquiry could not be submitted: " + error.message);
+    return;
+  }
+
+  showResult(prefix + "Result", "Your enquiry has been submitted successfully!");
+  el(prefix + "Name").value = "";
+  el(prefix + "Email").value = "";
+  el(prefix + "Message").value = "";
+
+  if (currentSession) await loadCustomerEnquiries();
+  if (isOwner) await loadOwnerEnquiries();
+}
+
+async function loadCustomerEnquiries() {
+  if (!currentSession || !currentSession.user) {
+    el("customerEnquiries").textContent =
+      "Please login to view your enquiries.";
+    return;
+  }
+
+  el("customerEnquiries").textContent = "Loading your enquiries...";
+
+  const { data, error } = await supabaseClient
+    .from("enquiries")
+    .select("id,name,email,message,created_at,status")
+    .eq("user_id", currentSession.user.id)
+    .order("created_at", { ascending: false });
+
+  if (error) {
+    el("customerEnquiries").textContent =
+      "Could not load enquiries: " + error.message;
+    return;
+  }
+
+  const container = el("customerEnquiries");
+  container.innerHTML = "";
+
+  if (!data || data.length === 0) {
+    container.textContent =
+      "No enquiries found. Submit a new enquiry while logged in.";
+    return;
+  }
+
+  data.forEach(function(item) {
+    const card = document.createElement("div");
+    card.className = "enquiry-card";
+
+    const title = document.createElement("h4");
+    title.textContent = item.message || "Enquiry";
+
+    const date = document.createElement("p");
+    date.textContent = "Date: " + formatDate(item.created_at);
+
+    const status = document.createElement("span");
+    const statusValue = item.status || "Pending";
+    status.className = "status" + (statusValue === "Completed" ? " done" : "");
+    status.textContent = "Status: " + statusValue;
+
+    card.append(title, date, status);
+    container.appendChild(card);
+  });
+}
+
+async function loadOwnerEnquiries() {
+  if (!isOwner) {
+    showResult("ownerResult", "Owner access required.");
+    return;
+  }
+
+  el("ownerEnquiries").textContent = "Loading enquiries...";
+
+  const { data, error } = await supabaseClient
+    .from("enquiries")
+    .select("*")
+    .order("created_at", { ascending: false });
+
+  if (error) {
+    el("ownerEnquiries").textContent =
+      "Could not load enquiries: " + error.message;
+    return;
+  }
+
+  allEnquiries = data || [];
+  displayOwnerEnquiries();
+}
+
+function displayOwnerEnquiries() {
+  const container = el("ownerEnquiries");
+  container.innerHTML = "";
+
+  const search = (el("searchEnquiries").value || "").trim().toLowerCase();
+
+  const filtered = allEnquiries.filter(function(item) {
+    const combined = [
+      item.name,
+      item.email,
+      item.message,
+      item.status
+    ].join(" ").toLowerCase();
+
+    return combined.includes(search);
+  });
+
+  if (filtered.length === 0) {
+    container.textContent = "No enquiries found.";
+    return;
+  }
+
+  filtered.forEach(function(item) {
+    const card = document.createElement("div");
+    card.className = "enquiry-card";
+
+    const heading = document.createElement("h3");
+    heading.textContent = item.name || "Customer";
+
+    const email = document.createElement("p");
+    email.textContent = "Email: " + (item.email || "Not provided");
+
+    const message = document.createElement("p");
+    message.textContent = "Enquiry: " + (item.message || "");
+
+    const date = document.createElement("p");
+    date.textContent = "Date: " + formatDate(item.created_at);
+
+    const currentStatus = item.status || "Pending";
+    const statusLabel = document.createElement("p");
+    statusLabel.textContent = "Current status: " + currentStatus;
+
+    const select = document.createElement("select");
+
+    ["Pending", "Completed"].forEach(function(value) {
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = value;
+      if (value === currentStatus) option.selected = true;
+      select.appendChild(option);
+    });
+
+    const saveButton = document.createElement("button");
+    saveButton.type = "button";
+    saveButton.textContent = "Save Status";
+    saveButton.addEventListener("click", function() {
+      updateEnquiryStatus(item.id, select.value, saveButton);
+    });
+
+    const emailLink = document.createElement("a");
+    emailLink.className = "btn";
+    emailLink.textContent = "Reply by Email";
+    emailLink.href =
+      "mailto:" + encodeURIComponent(item.email || "") +
+      "?subject=" +
+      encodeURIComponent("Regarding your enquiry - OKP KHAS OFFICIAL POINT");
+
+    const whatsappLink = document.createElement("a");
+    whatsappLink.className = "btn";
+    whatsappLink.textContent = "WhatsApp";
+    whatsappLink.href = "https://wa.me/?text=" + encodeURIComponent(
+      "Hello " + (item.name || "Customer") +
+      ", regarding your enquiry to OKP KHAS OFFICIAL POINT."
+    );
+    whatsappLink.target = "_blank";
+    whatsappLink.rel = "noopener";
+
+    card.append(
+      heading, email, message, date, statusLabel,
+      select, saveButton, emailLink, whatsappLink
+    );
+
+    container.appendChild(card);
+  });
+}
+
+async function updateEnquiryStatus(id, newStatus, button) {
+  if (!isOwner) {
+    alert("Owner access required.");
+    return;
+  }
+
+  if (!["Pending", "Completed"].includes(newStatus)) {
+    alert("Invalid status.");
+    return;
+  }
+
+  button.disabled = true;
+  button.textContent = "Saving...";
+
+  const { error } = await supabaseClient
+    .from("enquiries")
+    .update({ status: newStatus })
+    .eq("id", id);
+
+  if (error) {
+    alert("Status update failed: " + error.message);
+    button.disabled = false;
+    button.textContent = "Save Status";
+    return;
+  }
+
+  const found = allEnquiries.find(function(item) {
+    return item.id === id;
+  });
+
+  if (found) found.status 
+  <section id="services">
+<h2>Our Services</h2>
+  <a href="#services">Services</a>
+  
+async function resetPassword() {
+  const email = el("loginEmail").value.trim();
+
+  if (!email) {
+    alert("First enter your email address.");
+    return;
+  }
+
+  const { error } =
+    await supabaseClient.auth.resetPasswordForEmail(email);
+
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  alert("Password reset email sent if the account exists.");
+}
+
+
+// OWNER LOGIN
+async function ownerLogin() {
+  const email = el("ownerEmail").value.trim();
+  const password = el("ownerPassword").value;
+
+  if (!email || !password) {
+    alert("Enter owner email and password.");
+    return;
+  }
+
+  const { error } =
+    await supabaseClient.auth.signInWithPassword({
+      email,
+      password
+    });
+
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  const { data } = await supabaseClient.auth.getSession();
+
+  currentSession = data.session;
+  renderAccount(currentSession);
+
+  const allowed = await checkOwner();
+
+  if (!allowed) {
+    alert("This account is not authorized as an owner.");
+    return;
+  }
+
+  await loadOwnerEnquiries();
+  alert("Owner login successful.");
+}
+
+
+// CHECK OWNER AUTHORIZATION
+async function checkOwner() {
+  if (!currentSession) {
+    renderOwnerLoggedOut();
+    return false;
+  }
+
+  const { data, error } =
+    await supabaseClient.rpc("is_admin");
+
+  if (error || data !== true) {
+    renderOwnerLoggedOut();
+    return false;
+  }
+
+  isOwner = true;
+
+  el("ownerLoginArea").classList.add("hidden");
+  el("ownerDashboard").classList.remove("hidden");
+
+  showResult("ownerResult", "Owner access verified.");
+
+  return true;
+}
+
+
+// LOGOUT
+async function logout() {
+  const { error } = await supabaseClient.auth.signOut();
+
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  currentSession = null;
+  allEnquiries = [];
+
+  renderAccount(null);
+  renderOwnerLoggedOut();
+
+  showResult("ownerResult", "");
+
+  alert("You have been logged out.");
+}
+
+
+// SUBMIT ENQUIRY
+async function submitEnquiry(type) {
+  const prefix = type === "brand" ? "brand" : "general";
+
+  const name = el(prefix + "Name").value.trim();
+  const email = el(prefix + "Email").value.trim();
+  const message = el(prefix + "Message").value.trim();
+
+  if (!name || !email || !message) {
+    alert("Please fill all enquiry fields.");
+    return;
+  }
+
+  const row = {
+    name: name,
+    email: email,
+    message:
+      (type === "brand" ? "[Brand / Creator] " : "[General] ") +
+      message
+  };
+
+  if (currentSession && currentSession.user) {
+    row.user_id = currentSession.user.id;
+  }
+
+  const { error } = await supabaseClient
+    .from("enquiries")
+    .insert([row]);
+
+  if (error) {
+    alert("Enquiry could not be submitted: " + error.message);
+    return;
+  }
+
+  showResult(
+    prefix + "Result",
+    "Your enquiry has been submitted successfully!"
+  );
+
+  el(prefix + "Name").value = "";
+  el(prefix + "Email").value = "";
+  el(prefix + "Message").value = "";
+
+  if (currentSession) {
+    await loadCustomerEnquiries();
+  }
+
+  if (isOwner) {
+    await loadOwnerEnquiries();
+  }
+}
+
+
+// LOAD CUSTOMER ENQUIRIES
+async function loadCustomerEnquiries() {
+  if (!currentSession || !currentSession.user) {
+    el("customerEnquiries").textContent =
+      "Please login to view your enquiries.";
+    return;
+  }
+
+  el("customerEnquiries").textContent =
+    "Loading your enquiries...";
+
+  const { data, error } = await supabaseClient
+    .from("enquiries")
+    .select("id,name,email,message,created_at,status")
+    .eq("user_id", currentSession.user.id)
+    .order("created_at", { ascending: false });
+
+  if (error) {
+    el("customerEnquiries").textContent =
+      "Could not load enquiries: " + error.message;
+    return;
+  }
+
+  const container = el("customerEnquiries");
+  container.innerHTML = "";
+
+  if (!data || data.length === 0) {
+    container.textContent =
+      "No enquiries found. Submit a new enquiry while logged in.";
+    return;
+  }
+
+  data.forEach(function(item) {
+    const card = document.createElement("div");
+    card.className = "enquiry-card";
+
+    const title = document.createElement("h4");
+    title.textContent = item.message || "Enquiry";
+
+    const date = document.createElement("p");
+    date.textContent = "Date: " + formatDate(item.created_at);
+
+    const status = document.createElement("span");
+    const statusValue = item.status || "Pending";
+
+    status.className = "status" +
+      (statusValue === "Completed" ? " done" : "");
+
+    status.textContent = "Status: " + statusValue;
+
+    card.append(title, date, status);
+    container.appendChild(card);
+  });
+}
+
+
+// LOAD OWNER ENQUIRIES
+async function loadOwnerEnquiries() {
+  if (!isOwner) {
+    showResult("ownerResult", "Owner access required.");
+    return;
+  }
+
+  el("ownerEnquiries").textContent = "Loading enquiries...";
+
+  const { data, error } = await supabaseClient
+    .from("enquiries")
+    .select("*")
+    .order("created_at", { ascending: false });
+
+  if (error) {
+    el("ownerEnquiries").textContent =
+      "Could not load enquiries: " + error.message;
+    return;
+  }
+
+  allEnquiries = data || [];
+  displayOwnerEnquiries();
+}
+
+
+// DISPLAY OWNER ENQUIRIES
+function displayOwnerEnquiries() {
+  const container = el("ownerEnquiries");
+  container.innerHTML = "";
+
+  const search = (el("searchEnquiries").value || "")
+    .trim()
+    .toLowerCase();
+
+  const filtered = allEnquiries.filter(function(item) {
+    const combined = [
+      item.name,
+      item.email,
+      item.message,
+      item.status
+    ].join(" ").toLowerCase();
+
+    return combined.includes(search);
+  });
+
+  if (filtered.length === 0) {
+    container.textContent = "No enquiries found.";
+    return;
+  }
+
+  filtered.forEach(function(item) {
+    const card = document.createElement("div");
+    card.className = "enquiry-card";
+
+    const heading = document.createElement("h3");
+    heading.textContent = item.name || "Customer";
+
+    const email = document.createElement("p");
+    email.textContent =
+      "Email: " + (item.email || "Not provided");
+
+    const message = document.createElement("p");
+    message.textContent =
+      "Enquiry: " + (item.message || "");
+
+    const date = document.createElement("p");
+    date.textContent =
+      "Date: " + formatDate(item.created_at);
+
+    const currentStatus = item.status || "Pending";
+
+    const statusLabel = document.createElement("p");
+    statusLabel.textContent =
+      "Current status: " + currentStatus;
+
+    const select = document.createElement("select");
+
+    ["Pending", "Completed"].forEach(function(value) {
+      const option = document.createElement("option");
+
+      option.value = value;
+      option.textContent = value;
+
+      if (value === currentStatus) {
+        option.selected = true;
+      }
+
+      select.appendChild(option);
+    });
+
+    const saveButton = document.createElement("button");
+    saveButton.textContent = "Save Status";
+
+    saveButton.addEventListener("click", function() {
+      updateEnquiryStatus(item.id, select.value, saveButton);
+    });
+
+    const emailLink = document.createElement("a");
+
+    emailLink.className = "btn";
+    emailLink.textContent = "Reply by Email";
+
+    emailLink.href =
+      "mailto:" + encodeURIComponent(item.email || "") +
+      "?subject=" +
+      encodeURIComponent(
+        "Regarding your enquiry - OKP KHAS OFFICIAL POINT"
+      );
+
+    const whatsappLink = document.createElement("a");
+
+    whatsappLink.className = "btn";
+    whatsappLink.textContent = "WhatsApp";
+
+    whatsappLink.href =
+      "https://wa.me/?text=" +
+      encodeURIComponent(
+        "Hello " + (item.name || "Customer") +
+        ", regarding your enquiry to OKP KHAS OFFICIAL POINT."
+      );
+
+    whatsappLink.target = "_blank";
+    whatsappLink.rel = "noopener";
+
+    card.append(
+      heading,
+      email,
+      message,
+      date,
+      statusLabel,
+      select,
+      saveButton,
+      emailLink,
+      whatsappLink
+    );
+
+    container.appendChild(card);
+  });
+}
+
+
+// UPDATE ENQUIRY STATUS
+async function updateEnquiryStatus(id, newStatus, button) {
+  if (!isOwner) {
+    alert("Owner access required.");
+    return;
+  }
+
+  if (!["Pending", "Completed"].includes(newStatus)) {
+    alert("Invalid status.");
+    return;
+  }
+
+  button.disabled = true;
+  button.textContent = "Saving...";
+
+  const { error } = await supabaseClient
+    .from("enquiries")
+    .update({ status: newStatus })
+    .eq("id", id);
+
+  if (error) {
+    alert("Status update failed: " + error.message);
+
+    button.disabled = false;
+    button.textContent = "Save Status";
+    return;
+  }
+
+  const found = allEnquiries.find(function(item) {
+    return item.id === id;
+  });
+
+  if (found) {
+    found.status = newStatus;
+  }
+
+  displayOwnerEnquiries();
+
+  alert("Enquiry status updated successfully.");
+}
+
+
+// AUTH STATE CHANGE
+supabaseClient.auth.onAuthStateChange(function(event, session) {
+  currentSession = session;
+  renderAccount(session);
+
+  if (!session) {
+    renderOwnerLoggedOut();
+    allEnquiries = [];
+  }
+});
+
+
+// INITIALIZE APPLICATION
+async function initializeApp() {
+  const { data, error } =
+    await supabaseClient.auth.getSession();
+
+  if (error) {
+    console.error(error.message);
+    return;
+  }
+
+  currentSession = data.session;
+
+  renderAccount(currentSession);
+
+  if (currentSession) {
+    await loadCustomerEnquiries();
+    await checkOwner();
+
+    if (isOwner) {
+      await loadOwnerEnquiries();
+    }
+  }
+}
+
+initializeApp();
+
+</script>
+
+</body>
+</html>
